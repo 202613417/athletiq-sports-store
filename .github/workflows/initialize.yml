@@ -1,0 +1,22 @@
+name: Initialize verified source
+on:
+  push:
+    paths: ['.github/workflows/initialize.yml']
+permissions:
+  contents: write
+jobs:
+  initialize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install project source
+        run: |
+          if test -f athletiq-source.zip; then
+            unzip -o athletiq-source.zip
+            git rm athletiq-source.zip
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add --all
+            git commit -m 'Install AthletiQ source, SQL and illustrations'
+            git push
+          fi
