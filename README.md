@@ -1,5 +1,5 @@
 # AthletiQ
-An INT424 sports equipment store for a UAE audience. Student names and IDs: [group to complete].
+An INT424 sports equipment store for a UAE audience. Student team: Muhammad Faisal (202613417), Youssif Emad (202311744), and Omar Jassim (202310731).
 ## Run
 Serve the repository root with python3 -m http.server 8000 and open localhost:8000. The browser requires internet access for the Supabase client and hosted project. All prices are AED. Product illustrations are original vector artwork.
 ## Features
@@ -11,3 +11,4 @@ Category groups products. Customers link to Auth users. Orders belong to a custo
 Publish the main branch root with GitHub Pages.
 Repository: https://github.com/202613417/athletiq-sports-store
 Pages address: https://202613417.github.io/athletiq-sports-store/
+
